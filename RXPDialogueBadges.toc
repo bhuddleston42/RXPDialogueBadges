@@ -3,6 +3,7 @@
 ## Notes: Marks quest offers recommended by the current RestedXP step in Dialogue UI.
 ## Author: Baraius
 ## Version: 1.0.1
+## X-Curse-Project-ID: 1836138
 ## Dependencies: RXPGuides, DialogueUI
 
 RXPDialogueBadges.lua
