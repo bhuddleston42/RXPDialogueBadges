@@ -12,8 +12,6 @@ For **World of Warcraft: Forever** (interface 16001).
 
 RXPGuides, DialogueUI
 
-A LibDataBroker display such as Bazooka is needed to show broker controls.
-
 ## Controls
 
 Enable with RestedXP Guides and Dialogue UI.
