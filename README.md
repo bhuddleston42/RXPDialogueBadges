@@ -1,24 +1,18 @@
 # RXP Dialogue Badges
 
-Mark Dialogue UI quest offers that match your active RestedXP guide.
+Small guide badges on Dialogue UI quest offers help you recognize the quests relevant to your active RestedXP guide step.
 
-For **World of Warcraft: Forever** (interface 16001).
-
-- Small guide badges on relevant quest offers.
-- Follows the active guide step.
-- Does not accept quests or replace dialogue controls.
+- Follows the current guide step and marks relevant quest offers.
+- Keeps Dialogue UI’s existing appearance and controls.
+- Does not accept quests or choose dialogue options for you.
 
 ## Requirements
 
-RXPGuides, DialogueUI
+For WoW Forever. Enable this companion with [RestedXP Guides](https://www.curseforge.com/wow/addons/restedxp-guide) and [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui). It works with Dialogue UI’s quest offers; it does not replace the default game dialogue window.
 
-## Controls
+No guide content is included.
 
-Enable with RestedXP Guides and Dialogue UI.
-
-## Installation
-
-Install through CurseForge or extract the ZIP into your Forever Interface/AddOns folder. Keep the packaged folder name `RXPDialogueBadges` unchanged; this also preserves existing saved settings. Enable the listed dependencies.
+[Source code](https://github.com/bhuddleston42/RXPDialogueBadges) · [Report an issue](https://github.com/bhuddleston42/RXPDialogueBadges/issues)
 
 ## Publishing
 
