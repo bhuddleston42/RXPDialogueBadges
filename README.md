@@ -2,6 +2,8 @@
 
 Small guide badges on Dialogue UI quest offers help you recognize the quests relevant to your active RestedXP guide step.
 
+![Appearance preview of a RestedXP dialogue badge](https://media.forgecdn.net/attachments/2316/22/rxp-dialogue-preview-png.png)
+
 - Follows the current guide step and marks relevant quest offers.
 - Keeps Dialogue UI’s existing appearance and controls.
 - Does not accept quests or choose dialogue options for you.
